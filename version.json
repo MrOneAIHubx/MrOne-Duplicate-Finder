@@ -1,0 +1,17 @@
+{
+  "app": "MrOne Duplicate Finder",
+  "version": "1.0.1",
+  "tag": "v1.0.1",
+  "release_date": "2026-12-11",
+  "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.1/MrOne_Duplicate_Finder_Setup_1.0.1.exe",
+  "file_name": "MrOne_Duplicate_Finder_Setup_1.0.1.exe",
+  "sha256": "3f6f2362cd7f0c7e97c8f3d6d05ba7fb433db5f64881f51c91eea5a754cac4c0",
+  "size": 62957351,
+  "signed": false,
+  "min_windows": "10",
+  "release_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/tag/v1.0.1",
+  "notes": [
+    "Đóng cửa sổ khi đang xóa/chuyển: chờ dừng an toàn xong mới đóng (không mất file hoàn tác).",
+    "Đóng gói PyInstaller --onedir + bộ cài Inno Setup cho tài khoản hiện tại (không cần admin)."
+  ]
+}
