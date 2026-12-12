@@ -1,17 +1,31 @@
 {
   "app": "MrOne Duplicate Finder",
-  "version": "1.0.1",
-  "tag": "v1.0.1",
-  "release_date": "2026-12-11",
-  "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.1/MrOne_Duplicate_Finder_Setup_1.0.1.exe",
-  "file_name": "MrOne_Duplicate_Finder_Setup_1.0.1.exe",
-  "sha256": "3f6f2362cd7f0c7e97c8f3d6d05ba7fb433db5f64881f51c91eea5a754cac4c0",
-  "size": 62957351,
+  "version": "1.0.2",
+  "tag": "v1.0.2",
+  "release_date": "2026-12-12",
+  "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.2/MrOne_Duplicate_Finder_Setup_1.0.2.exe",
+  "file_name": "MrOne_Duplicate_Finder_Setup_1.0.2.exe",
+  "sha256": "d1cdeb634a6035699a427e82210b881dd4fed3b061d9e355fcd505cf3e828020",
+  "size": 62957773,
   "signed": false,
   "min_windows": "10",
-  "release_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/tag/v1.0.1",
+  "release_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/tag/v1.0.2",
   "notes": [
-    "Đóng cửa sổ khi đang xóa/chuyển: chờ dừng an toàn xong mới đóng (không mất file hoàn tác).",
-    "Đóng gói PyInstaller --onedir + bộ cài Inno Setup cho tài khoản hiện tại (không cần admin)."
-  ]
+    "Sửa lỗi cột cài đặt bên trái không cuộn xuống được (thanh cuộn bị ẩn, con lăn chuột không ăn).",
+    "Lăn chuột qua ô chọn trong cột trái không còn vô tình đổi lựa chọn.",
+    "Đang quét bị tắt giữa chừng: mở lại tool hỏi Quét tiếp, dùng lại phần đã quét (cache ghi định kỳ).",
+    "Kết quả quét được lưu lại — mở lại tool vẫn còn (tự bỏ file đã xóa / đã sửa). Lỗi bất ngờ ghi vào crash.log.",
+    "Android: quét chạy nền có thông báo tiến độ — chuyển app / tắt màn hình vẫn quét tiếp; bị tắt thì mở lại tự quét tiếp; kết quả được giữ lại."
+  ],
+  "android": {
+    "version": "1.0.2",
+    "version_code": 10002,
+    "package": "com.mrone.duplicatefinder",
+    "min_android": "11",
+    "file_name": "MrOne_Duplicate_Finder_1.0.2.apk",
+    "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.2/MrOne_Duplicate_Finder_1.0.2.apk",
+    "sha256": "098e346688442d89b86538c4e06daf829a6d7049944b1060beebf9304499d5e9",
+    "size": 210084,
+    "signing_cert_sha256": "ed0c3f2c4fd8871bd0b627e243f99f4453214939ebe625c44f16e0d69a1b8442"
+  }
 }
