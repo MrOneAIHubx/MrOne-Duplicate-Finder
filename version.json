@@ -1,31 +1,30 @@
 {
   "app": "MrOne Duplicate Finder",
-  "version": "1.0.2",
-  "tag": "v1.0.2",
+  "version": "1.0.3",
+  "tag": "v1.0.3",
   "release_date": "2026-12-12",
-  "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.2/MrOne_Duplicate_Finder_Setup_1.0.2.exe",
-  "file_name": "MrOne_Duplicate_Finder_Setup_1.0.2.exe",
-  "sha256": "d1cdeb634a6035699a427e82210b881dd4fed3b061d9e355fcd505cf3e828020",
-  "size": 62957773,
+  "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.3/MrOne_Duplicate_Finder_Setup_1.0.3.exe",
+  "file_name": "MrOne_Duplicate_Finder_Setup_1.0.3.exe",
+  "sha256": "f31ea04298ce845129df6c4652af5bb35e84b944105ed2e1f36a26d076e0b278",
+  "size": 60757770,
   "signed": false,
   "min_windows": "10",
-  "release_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/tag/v1.0.2",
+  "release_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/tag/v1.0.3",
   "notes": [
-    "Sửa lỗi cột cài đặt bên trái không cuộn xuống được (thanh cuộn bị ẩn, con lăn chuột không ăn).",
-    "Lăn chuột qua ô chọn trong cột trái không còn vô tình đổi lựa chọn.",
-    "Đang quét bị tắt giữa chừng: mở lại tool hỏi Quét tiếp, dùng lại phần đã quét (cache ghi định kỳ).",
-    "Kết quả quét được lưu lại — mở lại tool vẫn còn (tự bỏ file đã xóa / đã sửa). Lỗi bất ngờ ghi vào crash.log.",
-    "Android: quét chạy nền có thông báo tiến độ — chuyển app / tắt màn hình vẫn quét tiếp; bị tắt thì mở lại tự quét tiếp; kết quả được giữ lại."
+    "Sửa lỗi tool tự tắt ở Bước 5/6 (Vân tay ảnh/video) khi gặp video lỗi/hỏng: video giờ được đọc trong tiến trình riêng, video lỗi chỉ bị bỏ qua và tool quét tiếp.",
+    "Video làm treo bộ giải mã quá 3 phút cũng được bỏ qua thay vì làm đứng tool; ảnh xem trước và xác minh lần 2 của video cũng chạy trong tiến trình riêng.",
+    "Turbo vẫn đọc tối đa 8 video cùng lúc; khi quét tool hạ mức ưu tiên để máy vẫn mượt khi làm việc khác.",
+    "Android: hỏi quyền chạy ngầm (bỏ qua tối ưu hóa pin) để không bị tắt khi quét lâu; video quá lớn so với bộ nhớ được bỏ qua thay vì làm văng app."
   ],
   "android": {
-    "version": "1.0.2",
-    "version_code": 10002,
+    "version": "1.0.3",
+    "version_code": 10003,
     "package": "com.mrone.duplicatefinder",
     "min_android": "11",
-    "file_name": "MrOne_Duplicate_Finder_1.0.2.apk",
-    "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.2/MrOne_Duplicate_Finder_1.0.2.apk",
-    "sha256": "098e346688442d89b86538c4e06daf829a6d7049944b1060beebf9304499d5e9",
-    "size": 210084,
+    "file_name": "MrOne_Duplicate_Finder_1.0.3.apk",
+    "download_url": "https://github.com/MrOneAIHubx/MrOne-Duplicate-Finder/releases/download/v1.0.3/MrOne_Duplicate_Finder_1.0.3.apk",
+    "sha256": "4cacdc87bcb28cbfad8b6e64b0f851dee821a7eb52a21ac1bbf4cd0cc8742774",
+    "size": 212876,
     "signing_cert_sha256": "ed0c3f2c4fd8871bd0b627e243f99f4453214939ebe625c44f16e0d69a1b8442"
   }
 }
